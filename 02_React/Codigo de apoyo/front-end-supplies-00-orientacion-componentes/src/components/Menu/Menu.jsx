@@ -9,6 +9,7 @@ export default function Menu() {
                 <li><a href="#">Suministros</a></li>
                 <li><a href="#">Tiendas</a></li>
                 <li><a href="#">Contacto</a></li>
+                <li><a href="#">Pagos</a></li>
             </ul>
         </nav>
     );
