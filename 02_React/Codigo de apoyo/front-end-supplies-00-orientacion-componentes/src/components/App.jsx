@@ -14,7 +14,7 @@ export default function App() {
 
             {/* <Menu/> */}            
             {/*  <MenuProps backgroundColor="red"/> */}
-            <MenuPropsDesestructuracion backgroundColor="green"/>
+            <MenuPropsDesestructuracion backgroundColor="blue"/>
 
             {/* <MainContent/> */}
             {/* <MainContentFragmentExplicito/> */}
